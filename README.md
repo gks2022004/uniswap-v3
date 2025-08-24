@@ -76,6 +76,4 @@ SwapRouter deployed at: 0x...
 - Hardhat loads `.env` automatically via `dotenv` in `hardhat.config.js`.
 - If you see `HH117: Empty string for network URL`, ensure `.env` has no spaces around `=` and contains valid values.
 
-### Optional: local compilation of WETH9
 
-The repo also includes a `contracts/WETH9.sol` compatible with Solidity `0.4.18`. You can deploy it using `scripts/deploy-weth9.js` if you prefer compiling locally instead of using the artifact.
