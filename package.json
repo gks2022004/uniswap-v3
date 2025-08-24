@@ -1,0 +1,19 @@
+{
+  "name": "hardhat-project",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy:factory": "hardhat run --network sepolia scripts/deploy-v3-factory.js",
+    "deploy:weth9": "hardhat run --network sepolia scripts/deploy-weth9-from-artifact.js",
+    "deploy:router": "hardhat run --network sepolia scripts/deploy-swaprouter.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^17.2.1",
+    "hardhat": "^2.26.3"
+  },
+  "dependencies": {
+    "@uniswap/v2-periphery": "^1.1.0-beta.0",
+    "@uniswap/v3-core": "^1.0.1",
+    "@uniswap/v3-periphery": "^1.4.4"
+  }
+}
